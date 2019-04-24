@@ -1,0 +1,8 @@
+---
+title: Getting started with BrainVision Analyzer and Easycap
+tags: [dataformat, brainvision, eeg, layout]
+---
+
+# Getting started with BrainVision Analyzer and Easycap
+
+### Introduction
