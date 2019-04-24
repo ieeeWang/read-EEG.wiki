@@ -9,6 +9,7 @@ tags: [dataformat, EEG, poly5]
 
 [TMSi](https://www.tmsi.com/) provides technical and software solutions for the EEG recording in our EEG lab. The hardware of the EEG recording system includes two parts: the data acquisition hub, [Refa](http://www.tmsi.com/products/systems/item/refa) and the caps. The caps have integrated 64 passive Ag/AgCl electrodes with the 10-10 positioning. Most of the caps used in our experiments are provided by [EasyCap](https://www.easycap.de/wordpress/), along with the [manual](https://www.tmsi.com/support/manuals) of gel for the caps. The software of the EEG recording system is named as TMSi [Polybench](http://www.appliedbiosignals.com/index.php?id=polybench). It provides an [interface](https://info.tmsi.com/download-tmsi-matlab-interface) for MATLAB. 
 
+All the MATLAB functions used below can be found [here](https://github.com/ieeeWang/read-EEG).
 ### Reading raw EEG data
 
 Raw EEG data consists of three separate files:
@@ -44,6 +45,7 @@ Now, all data is saved in the structure EEG.data and all channels of EEG are at 
 
 Now we need to save EEG data into a matrix and get its corresponding channel name. we also need to record the location of all the triggers. Note that the triggers must be aligned to the EEG data when performing processing.
 Now we save EEG data into a matrix.
+
      Nch = 64;
      datacell = EEG.data(1:Nch);
      % cell 2 array
