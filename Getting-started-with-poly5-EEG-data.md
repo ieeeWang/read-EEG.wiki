@@ -100,6 +100,7 @@ The array TS includes two columns, the first one records the location of trigger
 ### Exporting & saving EEG structure for further analysis 
 
 We save the useful data in a new structure of EEG as following. The data is saved using the MATLAB format (`.mat`).
+TS includes two columns, the first one records the location of triggers and the second one its corresponding amplitude, e.g., the amplitude 3 indicates the onset of a trail and 1 the ending of a trial.
 
      % extract/save the EEG in a xxx.mat
      EEG={};
